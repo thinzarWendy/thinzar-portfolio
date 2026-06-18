@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thinzar-aung-win.vercel.app/sitemap.xml
